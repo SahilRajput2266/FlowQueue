@@ -68,6 +68,7 @@ http://localhost:5350
 ## 👨‍💻 Author
 
 **Sahil Chauhan (Sahil Rajput)**
+* Website: [sahilchauhan.dev](https://www.sahilchauhan.dev)
 * GitHub: [@SahilRajput2266](https://github.com/SahilRajput2266)
 * Email: [sahilrajput6244@gmail.com](mailto:sahilrajput6244@gmail.com)
 * LinkedIn: [Sahil Chauhan](https://www.linkedin.com/in/sahil-chauhan-6bb687237)
